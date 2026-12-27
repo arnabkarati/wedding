@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#3b0618">
+<title>Raina & Arnab | Royal Reception Invitation</title>
+<style>
+:root{--wine:#3b0618;--wine2:#650d2b;--gold:#e2bd75;--cream:#fff0d7;--ink:#5b1028}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#21020d;color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+button{font:inherit;cursor:pointer}
+#intro{min-height:100svh;display:grid;place-items:center;text-align:center;padding:25px;position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 40%,#791a37 0,#3b0618 55%,#160008 100%)}
+#intro:before{content:"";position:absolute;inset:14px;border:1px solid #dcb66a88;outline:1px solid #dcb66a22;outline-offset:6px;pointer-events:none}
+.intro-content{max-width:650px}
+.kicker{text-transform:uppercase;letter-spacing:.28em;color:var(--gold);font-size:.72rem}
+.intro-title{font-weight:normal;font-size:clamp(2.8rem,9vw,5.7rem);line-height:1.04;margin:18px 0;color:#fff0c9;text-shadow:0 0 30px #e2bd7555}
+.sub{letter-spacing:.18em;color:#f4d9b0;font-size:.82rem}
+.envelope-stage{height:260px;width:min(390px,86vw);margin:30px auto;position:relative;perspective:1200px;filter:drop-shadow(0 22px 30px #0008)}
+.envelope{position:absolute;inset:0;border:1px solid var(--gold);border-radius:5px;background:linear-gradient(145deg,#8d2442,#4b071c);overflow:hidden}
+.envelope:after{content:"";position:absolute;inset:0;background:linear-gradient(35deg,#6b102b 49%,transparent 50%),linear-gradient(-35deg,#7f1938 49%,transparent 50%);clip-path:polygon(0 100%,50% 47%,100% 100%);z-index:3}
+.flap{position:absolute;inset:0 0 auto;height:57%;background:linear-gradient(160deg,#a43b58,#690d2a);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;z-index:4;border-top:1px solid var(--gold)}
+.seal{position:absolute;z-index:5;top:46%;left:50%;transform:translate(-50%,-50%);height:64px;width:64px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#f8e1a3,#a66a2c);color:#650d2b;border:2px solid #f7df9b;box-shadow:0 0 24px #e2bd7566;font-size:1.5rem}
+.btn{border:1px solid #f0d28e;background:linear-gradient(135deg,#f0d28e,#b7833c);color:#4b071c;padding:14px 30px;border-radius:100px;letter-spacing:.08em;box-shadow:0 8px 30px #d8ae5c33;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 35px #e2bd7566}
+.smallhint{color:#e5c3b4;font-size:.85rem;margin-top:14px}
+#main{display:none;min-height:100svh;position:relative;padding:clamp(18px,4vw,50px);background:radial-gradient(ellipse at top,#68132e,#27020e 70%);overflow:hidden}
+#main.active{display:block;animation:fadeIn 1.2s ease both}
+.card{max-width:1000px;margin:0 auto;position:relative;border:1px solid var(--gold);padding:clamp(12px,2.5vw,28px);background:linear-gradient(135deg,#f9ebd0,#fff7e7 50%,#f1d9b3);color:var(--ink);box-shadow:0 25px 80px #0008}
+.card-inner{border:1px solid #bd914d;padding:clamp(18px,4vw,50px);position:relative;text-align:center;overflow:hidden}
+.card-inner:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 0,#fff8d8aa,transparent 50%);pointer-events:none}
+.ornament{color:#b68a45;font-size:1.5rem;letter-spacing:.3em}
+.couple-art{width:min(100%,570px);max-height:600px;object-fit:cover;object-position:top;border:1px solid #d4b16a;box-shadow:0 10px 30px #6b102b22;opacity:0;transform:scale(.94);animation:portraitReveal 1.5s .2s ease forwards}
+.titleline{font-size:clamp(.75rem,2vw,1rem);letter-spacing:.2em;text-transform:uppercase;color:#9a7136;margin:25px 0 12px}
+.names{font-size:clamp(3rem,9vw,6.5rem);font-weight:normal;line-height:1.05;margin:10px 0;color:#6a0d2b;text-shadow:0 2px 0 #fff9}
+.amp{color:#b88b42;font-style:italic;font-size:.7em}
+.reception{font-size:clamp(1.8rem,5vw,3.5rem);font-style:italic;margin:8px 0 20px;color:#7a1732}
+.message{font-size:clamp(1rem,2.5vw,1.25rem);line-height:1.7;font-style:italic;margin:18px auto;max-width:650px}
+.gold-rule{height:1px;max-width:500px;background:linear-gradient(90deg,transparent,#b68a45,transparent);margin:24px auto;position:relative}
+.gold-rule:after{content:"❧";position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:#f9ebd0;padding:0 12px;color:#b68a45;font-size:1.2rem}
+.details{display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:12px;margin:25px 0}
+.detail{border:1px solid #d8bc84;background:#fffaf0d9;padding:18px 12px;opacity:0;transform:translateY(25px)}
+.detail.reveal{animation:pop .8s cubic-bezier(.2,.8,.2,1) forwards}
+.detail .ico{font-size:1.8rem;color:#a97832;margin-bottom:7px}
+.detail h3{font-size:.72rem;text-transform:uppercase;letter-spacing:.16em;color:#a17432;margin:0 0 9px}
+.detail p{margin:0;line-height:1.55;font-size:clamp(.9rem,2vw,1.05rem)}
+.address{line-height:1.7;font-size:1rem;margin:15px auto;max-width:700px}
+.foot{font-style:italic;line-height:1.6;font-size:1.1rem;margin:25px auto}
+#save{margin:10px 0 0}
+#petals{position:fixed;inset:0;pointer-events:none;z-index:10;overflow:hidden}
+.petal{position:absolute;top:-30px;color:#c81c3c;opacity:.7;animation:fall linear forwards;text-shadow:0 0 10px #fff3}
+.spark{position:absolute;width:3px;height:3px;border-radius:50%;background:#f6d994;box-shadow:0 0 8px #f6d994;animation:twinkle 2s infinite}
+@keyframes fadeIn{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
+@keyframes portraitReveal{to{opacity:1;transform:scale(1)}}
+@keyframes pop{0%{opacity:0;transform:translateY(25px) scale(.92)}70%{transform:translateY(-4px) scale(1.02)}100%{opacity:1;transform:none}}
+@keyframes fall{to{transform:translateY(110vh) rotate(600deg);opacity:0}}
+@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:1;transform:scale(1.6)}}
+@media(max-width:680px){.details{grid-template-columns:1fr}.card-inner{padding:20px 12px}.envelope-stage{height:215px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div id="petals"></div>
+<section id="intro">
+ <div class="intro-content">
+  <div class="kicker">A royal celebration of love</div>
+  <h1 class="intro-title">A Tale of<br>Two Hearts</h1>
+  <p class="sub">RAINA & ARNAB · WEDDING RECEPTION</p>
+  <div class="envelope-stage">
+   <div class="envelope"><div class="flap" id="flap"></div><div class="seal" id="seal">♥</div></div>
+  </div>
+  <button class="btn" id="open">Unveil the Invitation ✦</button>
+  <p class="smallhint">Tap once to open our little world of forever</p>
+ </div>
+</section>
+<section id="main">
+ <div class="card"><div class="card-inner">
+  <div class="ornament">✧ ❧ ✧</div>
+  <p class="titleline">With the blessings of our families</p>
+  <p class="message">Joyfully invite you to celebrate the beginning<br>of our beautiful forever</p>
+  <img class="couple-art" src="bengali_couple_invitation.png" alt="Traditional Bengali bride and groom illustration" />
+  <h1 class="names">Raina <span class="amp">&</span> Arnab</h1>
+  <p class="titleline">Cordially invite you to their</p>
+  <h2 class="reception">Wedding Reception</h2>
+  <div class="gold-rule"></div>
+  <p class="message">Two hearts, one beautiful journey.<br>Join us as we celebrate the beginning of our forever.</p>
+  <div class="details">
+   <div class="detail" id="date"><div class="ico">♧</div><h3>Date</h3><p><strong>Friday<br>12 March 2027</strong></p></div>
+   <div class="detail" id="time"><div class="ico">◷</div><h3>Time</h3><p><strong>6:00 PM</strong><br>onwards</p></div>
+   <div class="detail" id="venue"><div class="ico">⌖</div><h3>Venue</h3><p><strong>Debonair Banquet Hall</strong><br>UK Dutta Rd, Gora Bazar, Rajbari,<br>Dum Dum, North Dumdum,<br>West Bengal 700028<br><small>Beside Pantaloons Dum Dum</small></p></div>
+  </div>
+  <div class="gold-rule"></div>
+  <p class="foot">Your presence will make our celebration truly special.</p>
+  <button class="btn" id="save">Save the Date ♥</button>
+  <div class="ornament" style="margin-top:24px">✧ ❧ ✧</div>
+ </div></div>
+</section>
+<audio id="music" src="royal_wedding_music.wav" preload="auto" loop></audio>
+<script>
+let opened=false;
+const music=document.getElementById('music');
+function shower(){
+ const root=document.getElementById('petals'), symbols=['✿','❀','♥','✧'];
+ for(let i=0;i<45;i++){let e=document.createElement('span');e.className='petal';e.textContent=symbols[Math.floor(Math.random()*symbols.length)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(12+Math.random()*22)+'px';e.style.animationDuration=(6+Math.random()*8)+'s';e.style.animationDelay=Math.random()*2+'s';root.appendChild(e);setTimeout(()=>e.remove(),16000)}
+}
+function stars(){for(let i=0;i<35;i++){let s=document.createElement('i');s.className='spark';s.style.left=Math.random()*100+'vw';s.style.top=Math.random()*100+'vh';s.style.animationDelay=Math.random()*2+'s';document.getElementById('main').appendChild(s)}}
+document.getElementById('open').addEventListener('click',()=>{
+ if(opened)return;opened=true;
+ music.volume=.38;music.play().catch(()=>{});
+ document.getElementById('flap').style.transition='transform 1s ease';document.getElementById('flap').style.transform='rotateX(180deg)';
+ document.getElementById('seal').style.transition='opacity .4s,transform .4s';document.getElementById('seal').style.opacity='0';document.getElementById('seal').style.transform='translate(-50%,-50%) scale(1.8)';
+ document.getElementById('open').style.opacity='0';
+ setTimeout(()=>{document.getElementById('intro').style.display='none';document.getElementById('main').classList.add('active');shower();stars();['date','time','venue'].forEach((id,i)=>setTimeout(()=>document.getElementById(id).classList.add('reveal'),900+i*450));},850);
+});
+document.getElementById('save').addEventListener('click',()=>{
+ const ics='BEGIN:VCALENDAR\\r\\nVERSION:2.0\\r\\nBEGIN:VEVENT\\r\\nDTSTART:20270312T123000Z\\r\\nDTEND:20270312T160000Z\\r\\nSUMMARY:Raina & Arnab Wedding Reception\\r\\nLOCATION:Debonair Banquet Hall, Dum Dum, West Bengal\\r\\nEND:VEVENT\\r\\nEND:VCALENDAR';
+ const blob=new Blob([ics],{type:'text/calendar'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Raina-Arnab-Reception.ics';a.click();URL.revokeObjectURL(url);
+});
+</script>
+</body></html>
